@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GYMMUSCLE - Tu Gimnasio de Confianza</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome para íconos -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVEGACIÓN ========== -->
+    <header class="header">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>GYMMUSCLE</span>
+            </div>
+
+            <!-- Menú hamburguesa (solo móvil) -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navegación -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#clases">Clases</a></li>
+                    <li><a href="#entrenadores">Entrenadores</a></li>
+                    <li><a href="#planes">Planes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<!-- ========== SECCIÓN HERO - CARRUSEL ========== -->
+<section class="hero" id="inicio">
+    <!-- Contenedor del carrusel -->
+    <div class="carousel-container">
+        <!-- Slides -->
+        <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-content">
+                <h1>Transforma tu <span>Cuerpo</span></h1>
+                <p>
+                    En <strong>GYMMUSCLE</strong> tenemos el mejor equipo, entrenadores
+                    certificados y un ambiente único para que logres tus metas.
+                </p>
+                <a href="#planes" class="btn-primary">Únete Ahora</a>
+            </div>
+        </div>
+
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-content">
+                <h1>Entrena con los <span>Mejores</span></h1>
+                <p>
+                    Nuestros entrenadores certificados te guiarán para alcanzar
+                    tus objetivos de manera segura y efectiva.
+                </p>
+                <a href="#entrenadores" class="btn-primary">Conócenos</a>
+            </div>
+        </div>
+
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-content">
+                <h1>Clases para <span>Todos</span></h1>
+                <p>
+                    Desde cardio hasta yoga, tenemos la clase perfecta para tu
+                    nivel y estilo de vida.
+                </p>
+                <a href="#clases" class="btn-primary">Ver Clases</a>
+            </div>
+        </div>
+
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-content">
+                <h1>Planes <span>Flexibles</span></h1>
+                <p>
+                    Encuentra el plan que mejor se adapte a ti y comienza tu
+                    transformación hoy mismo.
+                </p>
+                <a href="#planes" class="btn-primary">Ver Planes</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Indicadores (puntos) -->
+    <div class="carousel-indicators">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+        <span class="dot" data-slide="3"></span>
+    </div>
+
+    <!-- Flechas de navegación -->
+    <button class="carousel-btn prev" id="prevBtn">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="carousel-btn next" id="nextBtn">
+        <i class="fas fa-chevron-right"></i>
+    </button>
+</section>
+
+    <!-- ========== SECCIÓN CLASES ========== -->
+    <section class="clases" id="clases">
+        <div class="container">
+            <h2 class="section-title">Nuestras <span>Clases</span></h2>
+            <div class="clases-grid">
+                <!-- Card 1 -->
+                <div class="clase-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Cardio</h3>
+                    <p>Entrenamientos de alta intensidad para quemar grasa y mejorar tu resistencia.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="clase-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Musculación</h3>
+                    <p>Gana fuerza y volumen con nuestras rutinas personalizadas de pesas.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="clase-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Yoga & Flexibilidad</h3>
+                    <p>Equilibra mente y cuerpo con sesiones de yoga y estiramientos guiados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECCIÓN ENTRENADORES ========== -->
+    <section class="entrenadores" id="entrenadores">
+        <div class="container">
+            <h2 class="section-title">Nuestros <span>Entrenadores</span></h2>
+            <div class="entrenadores-grid">
+                <!-- Entrenador 1 -->
+                <div class="entrenador-card">
+                    <img
+                        src="https://randomuser.me/api/portraits/men/32.jpg"
+                        alt="Carlos Rodríguez"
+                    />
+                    <h3>Carlos Rodríguez</h3>
+                    <p>Especialista en Musculación</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Entrenador 2 -->
+                <div class="entrenador-card">
+                    <img
+                        src="https://randomuser.me/api/portraits/women/44.jpg"
+                        alt="Laura Méndez"
+                    />
+                    <h3>Laura Méndez</h3>
+                    <p>Experta en Cardio y Nutrición</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Entrenador 3 -->
+                <div class="entrenador-card">
+                    <img
+                        src="https://randomuser.me/api/portraits/men/45.jpg"
+                        alt="Javier Torres"
+                    />
+                    <h3>Javier Torres</h3>
+                    <p>Instructor de Yoga y Funcional</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECCIÓN PLANES ========== -->
+    <section class="planes" id="planes">
+        <div class="container">
+            <h2 class="section-title">Nuestros <span>Planes</span></h2>
+            <div class="planes-grid">
+                <!-- Plan Básico -->
+                <div class="plan-card">
+                    <h3>Básico</h3>
+                    <p class="precio">$29<small>/mes</small></p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Acceso a todas las máquinas</li>
+                        <li><i class="fas fa-check"></i> 3 clases grupales</li>
+                        <li><i class="fas fa-times"></i> Entrenador personal</li>
+                        <li><i class="fas fa-times"></i> Nutricionista</li>
+                    </ul>
+                    <a href="#" class="btn-plan">Elegir Plan</a>
+                </div>
+                <!-- Plan Premium -->
+                <div class="plan-card destacado">
+                    <span class="badge">Más Popular</span>
+                    <h3>Premium</h3>
+                    <p class="precio">$49<small>/mes</small></p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Acceso a todas las máquinas</li>
+                        <li><i class="fas fa-check"></i> Clases ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Entrenador personal</li>
+                        <li><i class="fas fa-check"></i> Nutricionista</li>
+                    </ul>
+                    <a href="#" class="btn-plan">Elegir Plan</a>
+                </div>
+                <!-- Plan Elite -->
+                <div class="plan-card">
+                    <h3>Élite</h3>
+                    <p class="precio">$79<small>/mes</small></p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Todo lo de Premium</li>
+                        <li><i class="fas fa-check"></i> Spa y sauna</li>
+                        <li><i class="fas fa-check"></i> Acceso 24/7</li>
+                        <li><i class="fas fa-check"></i> App exclusiva</li>
+                    </ul>
+                    <a href="#" class="btn-plan">Elegir Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECCIÓN CONTACTO ========== -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contacto-wrapper">
+                <form class="contacto-form">
+                    <input type="text" placeholder="Tu Nombre" required />
+                    <input type="email" placeholder="Tu Correo" required />
+                    <textarea rows="4" placeholder="Mensaje..."></textarea>
+                    <button type="submit" class="btn-primary">Enviar</button>
+                </form>
+                <div class="contacto-info">
+                    <p><i class="fas fa-map-pin"></i> Av. Siempre Viva 123, Lima</p>
+                    <p><i class="fas fa-phone"></i> +51 987 654 321</p>
+                    <p><i class="fas fa-envelope"></i> info@gymmuscle.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo y descripción -->
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>GYMMUSCLE</span>
+                    </div>
+                    <p>Transformando vidas a través del deporte y la constancia.</p>
+                </div>
+
+                <!-- Enlaces rápidos -->
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#clases">Clases</a></li>
+                        <li><a href="#entrenadores">Entrenadores</a></li>
+                        <li><a href="#planes">Planes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Redes Sociales -->
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 GYMMUSCLE. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPT ========== -->
+    <script src="javascript.js"></script>
+</body>
+</html>
